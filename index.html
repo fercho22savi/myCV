@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume Form</title>
+  <link rel="stylesheet" href="styles/myCV.css" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+  <div class="resume-container">
+    <aside class="sidebar">
+      <div>
+        <h1 class="logo"><i class="fa-solid fa-id-card"></i> miCV</h1>
+        <p class="score">
+          <span class="score-main"><i class="fa-solid fa-chart-line"></i> 10% Your resume score</span><br>
+          <span class="bonus"><i class="fa-solid fa-plus"></i> +10% Add job title</span>
+        </p>
+
+        <!-- Vertical Menu -->
+        <div class="menu">
+          <button id="btnPersonal" onclick="loadPersonalForm()"><i class="fa-solid fa-user"></i> Personal Details</button>
+          <button id="btnEmployment" class="active" onclick="loadEmploymentForm()"><i class="fa-solid fa-briefcase"></i> Employment History</button>
+          <button id="btnEducation" onclick="loadEducationForm()"><i class="fa-solid fa-graduation-cap"></i> Education</button>
+          <button id="btnSkills" onclick="loadSkillsForm()"><i class="fa-solid fa-star"></i> Skills</button>
+          <button id="btnLanguages" onclick="loadLanguagesForm()"><i class="fa-solid fa-language"></i> Languages</button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="form-section" id="formSection">
+      <!-- Default form will load here -->
+    </main>
+  </div>
+
+  <script src="scripts/myCV.js"></script>
+</body>
+</html>
